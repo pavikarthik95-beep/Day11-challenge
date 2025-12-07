@@ -1,0 +1,145 @@
+/* Background */
+.bg {
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #7ddff8, #6454f0, #d44bb5);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 30px;
+}
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+.navbar li {
+    opacity: 0.85;
+}
+.navbar .active {
+    font-weight: bold;
+    opacity: 1;
+}
+
+/* Card layout */
+.contact-card {
+    width: 80%;
+    margin: auto;
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    display: flex;
+    gap: 50px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+/* Left side - Form */
+.left {
+    flex: 1;
+}
+
+.left h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #444;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 110px;
+    resize: none;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #7ddff8, #6454f0, #d44bb5);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Right side */
+.right {
+    flex: 1;
+    text-align: center;
+}
+
+.contact-img {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+/* Contact Info */
+.contact-info {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 280px;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 18px 0;
+}
+
+/* Icons Box */
+.icon-box {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #efefff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6454f0;
+    font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .contact-card {
+        flex-direction: column;
+        width: 95%;
+        padding: 25px;
+    }
+
+    .contact-info {
+        text-align: left;
+    }
+}
